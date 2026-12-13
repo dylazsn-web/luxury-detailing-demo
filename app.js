@@ -467,7 +467,7 @@
     const out = [], base = now(), want = (T.agenda && T.agenda.diasAMostrar) || 6;
     for (let i = 1; out.length < want && i < 60; i++) {
       const d = dayAt(base, i);
-      if (tramos(d).length) out.push({ iso: iso(d.y, d.m, d.d), dow: d.dow, day: d.d, month: d.m - 1 });
+      if (H.texto || tramos(d).length) out.push({ iso: iso(d.y, d.m, d.d), dow: d.dow, day: d.d, month: d.m - 1 });
     }
     return out;
   })();
